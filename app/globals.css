@@ -1,0 +1,110 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: white;
+  color: black;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+}
+
+/* Dark Mode Styles */
+html.dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+html.dark body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+html.dark main {
+  background-color: #000000;
+}
+
+html.dark section {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Keep Navigation White in Dark Mode */
+html.dark nav {
+  background-color: white !important;
+  color: black !important;
+}
+
+html.dark nav a,
+html.dark nav button {
+  color: black !important;
+}
+
+html.dark nav .text-gray-500 {
+  color: #6b7280 !important;
+}
+
+html.dark nav .hover\:text-gold-600:hover {
+  color: #a67c3a !important;
+}
+
+html.dark .bg-white {
+  background-color: #09090b;
+}
+
+html.dark .bg-gold-50 {
+  background-color: #18181b;
+}
+
+html.dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #000000, #18181b);
+}
+
+html.dark .text-gray-700 {
+  color: #d4d4d8;
+}
+
+html.dark .text-gray-600 {
+  color: #a1a1a6;
+}
+
+html.dark .text-gray-500 {
+  color: #71717a;
+}
+
+html.dark .border-gray-300 {
+  border-color: #3f3f46;
+}
+
+html.dark .border-gold-200 {
+  border-color: #27272a;
+}
+
+html.dark .border-gold-500 {
+  border-color: #a67c3a;
+}
+
+html.dark .bg-gray-100 {
+  background-color: #27272a;
+}
+
+html.dark .bg-gold-500 {
+  background-color: #b89550;
+}
+
+html.dark .bg-gray-50 {
+  background-color: #18181b;
+}
+
+html.dark .dark\:shadow-gold {
+  box-shadow: 0 4px 20px rgba(184, 149, 80, 0.25) !important;
+}

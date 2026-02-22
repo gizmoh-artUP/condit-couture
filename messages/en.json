@@ -1,0 +1,19 @@
+{
+  "nav": {"home": "Home", "produkte": "Products", "events": "Events & News", "story": "Story", "kontakt": "Contact"},
+  "hero": {"since": "Since 2015", "title": "French Pastry in Frankfurt", "subtitle": "Craftsmanship meets modern art.", "cta_products": "To Our Products", "cta_contact": "Contact"},
+  "carousel": {
+    "item_1_title": "Signature Cake",
+    "item_1_quote": "Chocolate is not just food, it is philosophy.",
+    "item_2_title": "Seasonal Pastries",
+    "item_2_quote": "Every layer tells a story.",
+    "item_3_title": "Macarons & Petit Fours",
+    "item_3_quote": "Small but fine – perfection in detail.",
+    "item_4_title": "Wedding Cakes",
+    "item_4_quote": "As sweet as love itself.",
+    "item_5_title": "Seasonal Specials",
+    "item_5_quote": "Freshness you can taste."
+  },
+  "products": {"label": "More Products", "title": "Our Classics", "item_1": "Signature Cake", "item_1_desc": "Classic French chocolate cake", "item_2": "Seasonal Pastries", "item_2_desc": "Fine French pastries, baked fresh daily", "item_3": "Wedding Cakes", "item_3_desc": "Individual creations for your special day"},
+  "story_section": {"label": "Story", "title": "From Nothing to Passion", "text1": "Founded in 2015, we are a small pastry shop with great ambitions.", "text2": "French pastry meets craftsmanship and passion.", "cta": "Learn More"},
+  "contact_section": {"label": "Contact", "title": "Visit Us", "cafe": "Café & Shop", "address": "Musterstraße 123, 60311 Frankfurt", "hours": "Opening Hours", "mon_fri": "Mon – Fri: 08:00 – 19:00", "sat": "Sat: 10:00 – 18:00", "sun": "Sun: Closed", "phone": "Tel:", "email": "Email:"}
+}

@@ -1,0 +1,19 @@
+{
+  "nav": {"home": "Home", "produkte": "Produkte", "events": "Events & News", "story": "Story", "kontakt": "Kontakt"},
+  "hero": {"since": "Seit 2015", "title": "Französische Patisserie in Frankfurt", "subtitle": "Handwerkliche Qualität trifft moderne Kunst.", "cta_products": "Zu den Produkten", "cta_contact": "Kontakt"},
+  "carousel": {
+    "item_1_title": "Signature Torte",
+    "item_1_quote": "Schokolade ist nicht nur Essen, es ist Philosophie.",
+    "item_2_title": "Saisonale Patisserie",
+    "item_2_quote": "Jede Schicht erzählt eine Geschichte.",
+    "item_3_title": "Macarons & Petit Fours",
+    "item_3_quote": "Klein aber fein – Perfektion im Detail.",
+    "item_4_title": "Hochzeitstorten",
+    "item_4_quote": "Süß wie die Liebe selbst.",
+    "item_5_title": "Saison-Specials",
+    "item_5_quote": "Frische, die man schmeckt."
+  },
+  "products": {"label": "Mehr Produkte", "title": "Unsere Klassiker", "item_1": "Signature Torte", "item_1_desc": "Klassische französische Schokoladentorte", "item_2": "Saisonale Patisserie", "item_2_desc": "Feine französische Gebäcke, täglich frisch", "item_3": "Hochzeitstorten", "item_3_desc": "Individuelle Kreationen für deinen Tag"},
+  "story_section": {"label": "Story", "title": "Von Null zu Leidenschaft", "text1": "2015 gegründet, sind wir eine kleine Konditorei mit großem Anspruch.", "text2": "Französische Patisserie trifft auf handwerkliches Können und Leidenschaft.", "cta": "Mehr erfahren"},
+  "contact_section": {"label": "Kontakt", "title": "Besuche uns", "cafe": "Café & Verkauf", "address": "Musterstraße 123, 60311 Frankfurt", "hours": "Öffnungszeiten", "mon_fri": "Mo – Fr: 08:00 – 19:00", "sat": "Sa: 10:00 – 18:00", "sun": "So: Geschlossen", "phone": "Tel:", "email": "Mail:"}
+}
