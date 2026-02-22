@@ -9,6 +9,15 @@ const nextConfig = {
       {protocol: 'https', hostname: '*.borkenerzeitung.de'},
       {protocol: 'https', hostname: '**'}
     ]
+  },
+  async redirects() {
+    return [
+      {
+        source: '/',
+        destination: '/de',
+        permanent: false
+      }
+    ]
   }
 }
 module.exports = nextConfig
